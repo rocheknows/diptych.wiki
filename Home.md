@@ -1,7 +1,7 @@
 # Random Diptych generator for artists.
 
 ![](https://freight.cargo.site/t/original/i/bd18a428b495bffce1c401efe9745a733f79ef218c479790ac2f479d78422aec/Screenshot-2023-11-13-123001.png)
-
+![](https://freight.cargo.site/t/original/i/eb1409208a0a05051602201245af2191cb04ef51424855910538b891ebafeaa8/Screenshot-2023-11-13-124942.png)
 ***
 
 A fun experiment to generate diptychs of images in a localised browser environment.
