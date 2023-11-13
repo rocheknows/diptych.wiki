@@ -7,8 +7,26 @@
 A fun experiment to generate diptychs of images in a localised browser environment.
 Designed to be used with a code editor and previewed on a local host.
 
-If you are unfamiliar with the code and want to have a go, please visit this code-sandbox url and replace the images in the folder with your own images.
+***
 
-Simply replace the images in the 'img' and 'img2 folder'
+## Brief run down of how to get going for beginners
+
+1. Download a code editor (VS CODE)
+2. Download the code + unzip
+3. Open folder in code editor
+4. Download '_Live Server'_ Extension + install
+5. Right click on _index.html_ page and click _Open with live server_
+
+***
+
+To replace images with your own:## 
+
+Simply replace the images in the _'img_' and _'img2 folder'_
 - Make sure to rename the images to 1.jpg, 2.jpg, 3.jpg,......10.jpg
-The code currently supports 10 images in each folder. This can be changed by adding more to the array of each ( follow format of example is unsure how )
+- The code currently supports 10 images in each folder. This can be changed by adding more to the array of each ( follow format of example is unsure how )
+
+***
+
+**Free to use for educational and personal use. Please credit: Tom Roche 2023 if used in an educational context.**
+
+Share with friends!
