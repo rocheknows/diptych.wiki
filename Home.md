@@ -24,6 +24,7 @@ To replace images with your own:##
 Simply replace the images in the _'img_' and _'img2 folder'_
 - Make sure to rename the images to 1.jpg, 2.jpg, 3.jpg,......10.jpg
 - The code currently supports 10 images in each folder. This can be changed by adding more to the array of each ( follow format of example is unsure how )
+- Ensure code and image file extensions match. (jpeg/ jpg) - this will cause issues if not checked
 
 ***
 
